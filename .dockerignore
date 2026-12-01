@@ -1,0 +1,11 @@
+.git
+.gitignore
+.pytest_cache
+__pycache__
+.ipynb_checkpoints
+*.pyc
+mlflow.db
+mlruns
+.env
+ai-env
+.venv

@@ -1,0 +1,5 @@
+fastapi==0.165.0
+uvicorn[standard]
+scikit-learn
+joblib
+numpy

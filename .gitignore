@@ -1,0 +1,30 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environments
+ai-env/
+venv/
+.venv/
+.env
+
+# Testing and notebooks
+.pytest_cache/
+.ipynb_checkpoints/
+
+# MLflow local tracking data
+mlflow.db
+mlflow.db-shm
+mlflow.db-wal
+mlruns/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
